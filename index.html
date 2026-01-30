@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Interativo</title>
+    <style>
+        body {
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/a/a4/Ada_Lovelace_portrait.jpg');
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-color: rgba(180, 125, 125, 0.7);
+            background-blend-mode: lighten;
+        }
+        
+        #Questoes {
+            background-color: rgba(248, 216, 216, 0.59);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px auto;
+        }
+    </style>
+
+
+    <script src="script2.js"></script>
+</head>
+<body>
+    <div id="Questoes" style="text-align: center; width: 65%;">
+        <h4>Quiz Interativo de História</h4>
+        <div style="text-align: left;">
+            <p>Quem falou dessa terra não levo nem o pó?</p> 
+            <input type="radio" id="q1-carlota" name="q1" value="carlota">
+            <label for="q1-carlota"> A)Carlota Joaquina</label><br>
+            <input type="radio" id="q1-Maria" name="q1" value="Maria">
+            <label for="q1-Maria"> B) Maria Antonieta </label><br>
+            <input type="radio" id="q1-Princesa" name="q1" value="Princesa">
+            <label for="q1-Princesa"> C) Princesa Isabel </label>
+        </div>
+
+        <div style="text-align: left; width: 65%;">
+            <p>Em que período ocorreu a Revolução Francesa?</p> 
+            <input type="radio" id="q2-1789" name="q2" value="1789 e 1799">
+            <label for="q2-1789">A) 1789 e 1799</label><br>
+            <input type="radio" id="q2-1979" name="q2" value="1979">
+            <label for="q2-1979">B) 1979 </label><br>
+            <input type="radio" id="q2-1800" name="q2" value="1800">
+            <label for="q2-1800"> C) 1770 </label><br>
+        </div>
+
+        <div style="text-align: left; width:65%;">
+            <p>Quem inventou o primeiro algoritmo processado por uma máquina?</p> 
+            <input type="radio" id="q3-Elizabeth" name="q3" value="Elizabeth Báthory">
+            <label for="q3-Elizabeth">A) Elizabeth Báthory</label><br>
+            <input type="radio" id="q3-Ada" name="q3" value="Ada">
+            <label for="q3-Ada">B) Ada Lovelace </label><br>
+            <input type="radio" id="q3-Niccolo" name="q3" value="Niccolò Paganini">
+            <label for="q3-Niccolo"> C) Niccolò Paganini </label><br>
+        </div>
+
+        <div style="text-align: left; width:65%;">
+            <p>Quem foi o responsável pela independência do Brasil?</p> 
+            <input type="radio" id="q4-DomPedro" name="q4" value="Dom Pedro-I">
+            <label for="q4-DomPedro">A) Dom Pedro-I  </label><br>
+            <input type="radio" id="q4-Leopoldina" name="q4" value="Leopoldina">
+            <label for="q4-Leopoldina">B) Leopoldina Imperatriz do Brasil </label><br>
+            <input type="radio" id="q4-nenhuma" name="q4" value="Nenhuma">
+            <label for="q4-nenhuma"> C) Nenhuma das alternativas acima </label><br>
+        </div>
+
+        <div style="text-align: left; width:65%;">
+            <p>Qual é o autor de Capitães da Areia?</p> 
+            <input type="radio" id="q5-Euclides" name="q5" value="Euclides">
+            <label for="q5-Euclides">A) Euclides da Cunha </label><br>
+            <input type="radio" id="q5-Machado" name="q5" value="Machado">
+            <label for="q5-Machado">B) Machado de Assis </label><br>
+            <input type="radio" id="q5-Jorge" name="q5" value="Jorge Amado">
+            <label for="q5-Jorge"> C) Jorge Amado</label><br>
+        </div>
+        <br>
+        <button onclick="corrigir()">Enviar para correção</button>
+        <div id="resultado" style="margin-top: 20px; font-weight: bold;"></div>
+    </div>
+</body>
+</html>
